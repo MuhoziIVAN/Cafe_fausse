@@ -1,0 +1,2 @@
+# The Flask API is hosted separately from the Vercel frontend.
+backend/
